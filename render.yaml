@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: kamakhyay
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /healthz
+    domains:
+      - kamakhyay.com
+      - www.kamakhyay.com
