@@ -68,6 +68,29 @@ def index():
     return FileResponse(os.path.join(PUB, "index.html"))
 
 
+@app.get("/pricing")
+@app.get("/terms")
+@app.get("/privacy")
+@app.get("/refund")
+@app.get("/contact")
+def pages():
+    return FileResponse(os.path.join(PUB, "pages.html"))
+
+
+@app.get("/robots.txt", include_in_schema=False)
+def robots():
+    from fastapi.responses import PlainTextResponse
+    return PlainTextResponse("User-agent: *\nAllow: /\nSitemap: https://kamakhyay.com/sitemap.xml\n")
+
+
+@app.get("/sitemap.xml", include_in_schema=False)
+def sitemap():
+    from fastapi.responses import Response
+    urls = "".join(f"<url><loc>https://kamakhyay.com{u}</loc></url>" for u in ["/", "/pricing", "/contact", "/terms", "/privacy", "/refund"])
+    return Response(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
+                    media_type="application/xml")
+
+
 @app.get("/healthz")
 def health():
     return {"ok": True}

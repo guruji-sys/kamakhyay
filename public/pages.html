@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamakhyay Life Guidance</title>
+<meta name="theme-color" content="#5a0f14">
+<link rel="icon" href="/static/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Tiro+Devanagari+Hindi&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/site.css">
+<style>.pg{display:none}.pg.on{display:block}</style>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="brand" href="/"><img src="/static/icon-192.png" alt="">KAMAKHYAY</a>
+  <nav class="links"><a href="/#sewa">Sevayein</a><a href="/#tools">Muft Kundli</a><a href="/pricing">Pricing</a><a href="/contact">Sampark</a><a href="https://www.youtube.com/@KAMAKHYAY" target="_blank" rel="noopener">▶ YouTube</a></nav>
+</div></div>
+<main><div class="doc">
+
+<section class="pg" id="pricing">
+  <h1>Sevayein aur Daam</h1>
+  <p class="mute">Sabhi daam rupaye me, sabhi kar sahit. Bhugtaan UPI se.</p>
+  <div class="cards" id="svc"></div>
+  <div class="card" id="book" style="margin-top:28px">
+    <h2 class="t">Booking aur bhugtaan</h2>
+    <label>Seva chuniye</label><select id="bs"></select>
+    <div class="pay" style="margin-top:18px">
+      <div><img src="/static/upi-qr.png" alt="UPI QR"><p class="mute" style="text-align:center">Kisi bhi UPI app se scan karein</p></div>
+      <div>
+        <p>Rashi: <b class="price" id="bamt" style="font:700 26px Cinzel,serif;color:var(--red)"></b></p>
+        <p>UPI ID: <span class="upi">viditagarwal7792@oksbi</span></p>
+        <p><a class="b1" id="bupi" href="#">📱 UPI app se seedha bhugtaan</a></p>
+        <p class="mute">Mobile par button dabane se GPay / PhonePe / Paytm khulega, rashi pehle se bhari hogi. Computer par QR scan karein aur upar likhi rashi daalein. Bhugtaan ke baad app me dikhne wala <b>UTR / Transaction ID</b> note kar lein.</p>
+      </div>
+    </div>
+    <h3>Apna vivran bhejiye</h3>
+    <div class="grid">
+      <div><label>Naam *</label><input id="fn" maxlength="80"></div>
+      <div><label>Email *</label><input id="fe" type="email" maxlength="120"></div>
+      <div><label>Mobile / WhatsApp *</label><input id="fp" maxlength="15"></div>
+      <div><label>Janm tarikh *</label><input id="fd" type="date"></div>
+      <div><label>Janm samay *</label><input id="ft" type="time"></div>
+      <div><label>Janm sthaan *</label><input id="fl" maxlength="120"></div>
+    </div>
+    <div class="grid" style="margin-top:12px" id="partner" hidden>
+      <div><label>Jeevansaathi ka naam</label><input id="sn"></div>
+      <div><label>Unki janm tarikh</label><input id="sd" type="date"></div>
+      <div><label>Unka janm samay</label><input id="st" type="time"></div>
+      <div><label>Unka janm sthaan</label><input id="sl"></div>
+    </div>
+    <div style="margin-top:12px"><label>Aapke prashn</label><textarea id="fq" rows="3" maxlength="1000"></textarea></div>
+    <div style="margin-top:12px"><label>UTR / Transaction ID *</label><input id="fu" maxlength="40" placeholder="12 ank ka UTR number"></div>
+    <button class="btn" id="fsend">Booking bhejein</button><div class="err" id="ferr"></div><div class="ok" id="fok"></div>
+    <p class="mute">Bhugtaan ki jaanch ke baad 24 ghante me email par pushti milegi. Report 48 ghante me, aur call ka samay email se tay hoga.</p>
+  </div>
+</section>
+
+<section class="pg" id="terms">
+  <h1>Terms &amp; Conditions</h1>
+  <p class="mute">Antim sanshodhan: 13 December 2026</p>
+  <p>Ye shartein kamakhyay.com ("Website") aur Kamakhyay Life Guidance ("hum") dwara di jaane wali sabhi sevaon par laagu hain. Website ya seva ka upyog karke aap in sharton ko sweekar karte hain.</p>
+  <h2>1. Seva ka swaroop</h2><p>Hum Vedic jyotish par aadharit kundli report, kundli milan, paramarsh aur upay-margdarshan dete hain. Ye sevayein margdarshan aur manoranjan/aastha ke liye hain. Hum kisi bhi parinaam ki guarantee nahi dete.</p>
+  <h2>2. Visheshagya salah ka vikalp nahi</h2><p>Jyotish salah medical, kaanooni, vittiya ya manovaigyanik salah ka vikalp nahi hai. Swasthya, kaanoon, nivesh ya kisi gambhir nirnay ke liye us kshetra ke yogya visheshagya se salah lein. Hum mrityu, aayu ya gambhir rog ki bhavishyavani nahi karte.</p>
+  <h2>3. Aapki zimmedaari</h2><p>Report ki sateekta aapke diye janm-vivran par nirbhar hai. Galat vivran ke kaaran bani report ki zimmedaari hamari nahi hai. Seva ke liye aapki umar 18 varsh ya usse adhik honi chahiye.</p>
+  <h2>4. Bhugtaan</h2><p>Sabhi daam Pricing page par diye gaye hain. Bhugtaan UPI se hota hai. Seva bhugtaan ki pushti ke baad shuru hoti hai.</p>
+  <h2>5. Delivery</h2><p>Report bhugtaan aur poore vivran ke 48 ghante ke andar email par bheji jaati hai. Paramarsh call ka samay email ke zariye aapki suvidha se tay hota hai.</p>
+  <h2>6. Bauddhik sampada</h2><p>Website ki saamagri, design aur report hamari sampatti hain. Report aapke nijee upyog ke liye hai.</p>
+  <h2>7. Daayitva ki seema</h2><p>Hamari kisi bhi seva ke liye hamara kul daayitva us seva ke liye chukaayi gayi rashi tak seemit hai.</p>
+  <h2>8. Kaanoon aur kshetradhikar</h2><p>Ye shartein Bharat ke kaanoon ke adheen hain. Kisi bhi vivaad ka kshetradhikar Meerut, Uttar Pradesh ke nyayalayon ka hoga.</p>
+  <h2>9. Sampark</h2><p>Prashn ke liye: <a href="mailto:guruji@kamakhyay.com">guruji@kamakhyay.com</a></p>
+</section>
+
+<section class="pg" id="privacy">
+  <h1>Privacy Policy</h1>
+  <p class="mute">Antim sanshodhan: 13 December 2026</p>
+  <h2>Hum kya jaankari lete hain</h2><p><b>Muft tools:</b> aapki daali janm-tithi, samay aur sthaan sirf ganana ke liye server par jaate hain aur save nahi hote. <b>Paid seva:</b> naam, email, mobile, janm-vivran, aapke prashn aur bhugtaan ka UTR number.</p>
+  <h2>Upyog</h2><p>Ye jaankari sirf aapki report banane, aapse sampark karne aur bhugtaan ki jaanch ke liye upyog hoti hai. Hum aapki jaankari kisi ko bechte, kiraye par nahi dete, aur marketing ke liye teesre paksh ko nahi dete.</p>
+  <h2>Bhugtaan</h2><p>Bhugtaan aapke UPI app aur bank ke zariye hota hai. Hum aapka card, bank ya UPI PIN kabhi nahi maangte aur na hi save karte hain.</p>
+  <h2>Suraksha aur avadhi</h2><p>Website HTTPS (encrypted) par chalti hai. Paid seva ka vivran seva poori hone ke baad 1 saal tak rakha jaata hai, taaki aap dobara prashn pooch sakein. Aap kabhi bhi email karke apna data hatwa sakte hain.</p>
+  <h2>Cookies</h2><p>Hum tracking ya vigyapan cookies ka upyog nahi karte.</p>
+  <h2>Aapke adhikaar</h2><p>Digital Personal Data Protection Act, 2023 ke tahat aap apni jaankari dekhne, sudharne ya hatwane ka anurodh <a href="mailto:guruji@kamakhyay.com">guruji@kamakhyay.com</a> par kar sakte hain.</p>
+</section>
+
+<section class="pg" id="refund">
+  <h1>Refund &amp; Cancellation Policy</h1>
+  <p class="mute">Antim sanshodhan: 13 December 2026</p>
+  <h2>Cancellation</h2><ul><li>Report taiyaar hone se pehle, ya paramarsh call se 12 ghante pehle tak radd karne par: <b>100% refund</b>.</li>
+  <li>Paramarsh call ka samay ek baar muft badla ja sakta hai (12 ghante pehle soochna dein).</li></ul>
+  <h2>Refund nahi</h2><ul><li>Report email par bhej di jaane ke baad.</li><li>Paramarsh call ho jaane ke baad, ya bina soochna call par na aane par.</li><li>Bhavishyavani ke parinaam se asantushti ke aadhar par (jyotish margdarshan hai, guarantee nahi).</li></ul>
+  <h2>Galti hamari ho to</h2><p>Agar report 48 ghante me na mile, ya galat vyakti ki report bheji jaaye, to aap poora refund ya muft sudhaar chun sakte hain.</p>
+  <h2>Prakriya</h2><p>Refund ke liye UTR number ke saath <a href="mailto:guruji@kamakhyay.com">guruji@kamakhyay.com</a> par email karein. Sweekrit refund 5–7 kaam ke dino me usi UPI / bank khate me lauta diya jaata hai.</p>
+</section>
+
+<section class="pg" id="contact">
+  <h1>Contact Us</h1>
+  <div class="card"><p><b>Kamakhyay Life Guidance</b><br>Sanchalak: Vidit Agarwal</p>
+  <p>📧 Email: <a href="mailto:guruji@kamakhyay.com">guruji@kamakhyay.com</a></p>
+  <p>▶ YouTube: <a href="https://www.youtube.com/@KAMAKHYAY" target="_blank" rel="noopener">@KAMAKHYAY</a></p>
+  <p>📍 Meerut, Uttar Pradesh, Bharat</p>
+  <p>🕘 Samay: Somvaar – Shanivaar, subah 10 se shaam 7 baje tak. Email ka uttar 24 ghante me.</p></div>
+</section>
+
+</div></main>
+<footer><div class="in">
+  <div><h4>Kamakhyay Life Guidance</h4>दिशा सही, निर्णय सही, जीवन सफल</div>
+  <div><h4>Jaankari</h4><a href="/pricing">Pricing</a><a href="/terms">Terms &amp; Conditions</a><a href="/privacy">Privacy Policy</a><a href="/refund">Refund &amp; Cancellation</a><a href="/contact">Contact Us</a></div>
+  <div><h4>Sampark</h4><a href="mailto:guruji@kamakhyay.com">guruji@kamakhyay.com</a><a href="https://www.youtube.com/@KAMAKHYAY" target="_blank" rel="noopener">▶ YouTube @KAMAKHYAY</a></div>
+</div><div class="legal">© <span id="yr"></span> Kamakhyay Life Guidance · Phal margdarshan ke liye hain, guarantee nahi · Kamakhya mandir se sambaddh nahi</div></footer>
+<script src="/static/services.js"></script>
+<script>
+const $=s=>document.querySelector(s);$('#yr').textContent=new Date().getFullYear();
+const page=location.pathname.replace(/^\/|\/$/g,'')||'pricing';
+($('#'+page)||$('#pricing')).classList.add('on');
+document.title=({pricing:'Pricing',terms:'Terms & Conditions',privacy:'Privacy Policy',refund:'Refund & Cancellation',contact:'Contact Us'}[page]||'Pricing')+' · Kamakhyay Life Guidance';
+const sel=$('#bs');sel.innerHTML=SERVICES.map(s=>`<option value="${s.id}">${s.name} · ${inr(s.price)}</option>`).join('');
+const want=new URLSearchParams(location.search).get('s');if(want&&SERVICES.some(s=>s.id==want))sel.value=want;
+function upd(){const s=SERVICES.find(x=>x.id==sel.value);$('#bamt').textContent=inr(s.price);
+ $('#bupi').href=`upi://pay?pa=${encodeURIComponent(UPI_ID)}&pn=${encodeURIComponent(UPI_NAME)}&am=${s.price}.00&cu=INR&tn=${encodeURIComponent('Kamakhyay '+s.id)}`;
+ $('#partner').hidden=s.id!='milan'}
+sel.onchange=upd;upd();
+$('#fsend').onclick=()=>{const e=$('#ferr');e.textContent='';$('#fok').textContent='';
+ const v=id=>$('#'+id).value.trim(),need=['fn','fe','fp','fd','ft','fl','fu'];
+ if(need.some(i=>!v(i))){e.textContent='Kripya sabhi * wale khaane bhariye';return}
+ if(!/^\S+@\S+\.\S+$/.test(v('fe'))){e.textContent='Email sahi nahi hai';return}
+ const s=SERVICES.find(x=>x.id==sel.value);
+ let body=`Seva: ${s.name} (${inr(s.price)})\nUTR: ${v('fu')}\n\nNaam: ${v('fn')}\nEmail: ${v('fe')}\nMobile: ${v('fp')}\nJanm: ${v('fd')} ${v('ft')}, ${v('fl')}\n`;
+ if(s.id=='milan')body+=`\nJeevansaathi: ${v('sn')}\nJanm: ${v('sd')} ${v('st')}, ${v('sl')}\n`;
+ body+=`\nPrashn:\n${v('fq')}\n`;
+ location.href=`mailto:${CONTACT}?subject=${encodeURIComponent('Booking: '+s.name+' · UTR '+v('fu'))}&body=${encodeURIComponent(body)}`;
+ $('#fok').textContent='Aapka email app khul gaya hoga. Wahan "Send" dabaiye. Na khule to ye vivran guruji@kamakhyay.com par email kar dijiye.'};
+</script>
+</body>
+</html>
